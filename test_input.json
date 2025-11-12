@@ -1,0 +1,11 @@
+{
+  "input": {
+    "prompt": "Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.",
+    "resolution": "720p",
+    "num_inference_steps": 40,
+    "guidance_scale": 4.0,
+    "guidance_scale_2": 3.0,
+    "num_frames": 81,
+    "fps": 16
+  }
+}
